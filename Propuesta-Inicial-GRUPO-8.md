@@ -4,9 +4,9 @@
 
 ### Integrantes: 
 
-Diana Urbano
-Edinson Fernandez
-Daren Rodríguez
+****Diana Urbano
+****Edinson Fernandez
+****Daren Rodríguez
 
 # Resumen
 
