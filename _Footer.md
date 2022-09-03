@@ -1,1 +1,0 @@
-![536 muestras geoquimicas en Perú](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/suelos_peru.png
