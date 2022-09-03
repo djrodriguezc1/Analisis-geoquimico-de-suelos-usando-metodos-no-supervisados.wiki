@@ -23,3 +23,12 @@ Enlaces de descarga:
 https://www.gob.pe/institucion/ingemmet/informes-publicaciones/1423546-base-de-datos-de-geoquimica
 
 * [Archivos base de datos original](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/2_BD_Geoqu%C3%ADmica%20de%20Suelos.rar.rar)
+
+> Base de datos luego del proceso de limpieza
+
+La base de datos unificada de suelos superficiales contiene inicialmente 540 registros que posteriormente luego de la limpieza se reducen a 536 registros de muestras.
+
+* [Base de datos con limpieza de datos](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/suelos_peru.xlsx)
+
+> Mapa web con las 534 muestras geoquímicas de suelos
+[Mapa web 536 muestras](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/map_suelos_peru.html)
