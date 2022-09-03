@@ -1,0 +1,1 @@
+![536 muestras geoquimicas en Perú](from folium import plugins from folium import FeatureGroup from folium.folium import Map from folium.map import Tooltip)
