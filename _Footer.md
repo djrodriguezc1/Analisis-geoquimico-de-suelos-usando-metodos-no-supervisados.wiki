@@ -1,1 +1,1 @@
-![536 muestras geoquimicas en Perú](from folium import plugins from folium import FeatureGroup from folium.folium import Map from folium.map import Tooltip)
+![536 muestras geoquimicas en Perú](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/suelos_peru.png
