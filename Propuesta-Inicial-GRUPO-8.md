@@ -32,4 +32,4 @@ La base de datos unificada de suelos superficiales contiene inicialmente 540 reg
 
 > Mapa web con las 534 muestras geoquímicas de suelos
 
-[Mapa web 536 muestras](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/map_suelos_peru.html)
+[Mapa web 536 muestras](https://djrodriguezc1.github.io/Mapa-geoquimico-suelos-Per-/)
