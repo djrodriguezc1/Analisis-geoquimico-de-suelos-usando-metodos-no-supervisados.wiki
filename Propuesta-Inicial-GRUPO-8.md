@@ -22,4 +22,4 @@ El archivo 2_BD_Geoquímica de Suelos.rar corresponde a 4 documentos de Excel co
 Enlaces de descarga: 
 https://www.gob.pe/institucion/ingemmet/informes-publicaciones/1423546-base-de-datos-de-geoquimica
 
-``[Archivos base de datos original](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/2_BD_Geoqu%C3%ADmica%20de%20Suelos.rar.rar)
+* [Archivos base de datos original](https://github.com/djrodriguezc1/Analisis-geoquimico-de-suelos-usando-metodos-no-supervisados/blob/main/2_BD_Geoqu%C3%ADmica%20de%20Suelos.rar.rar)
